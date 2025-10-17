@@ -1,6 +1,5 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
-import InicioView from '@/views/InicioView.vue'
 
 const routes = [
   {
@@ -9,10 +8,10 @@ const routes = [
     component: HomeView
   },
   {
-    path: '/inicio',
-    name: 'inicio',
-    component: InicioView
-  }
+    path: '/millas/:id',
+    name: 'MillasView',
+    component: () => import('@/views/MillasView.vue'),
+  },
 ]
 
 const router = createRouter({
